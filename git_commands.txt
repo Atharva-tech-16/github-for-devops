@@ -4,5 +4,9 @@ git add .   OR   git add filename
 git rm --cached filename
 git restore
 git commit -m "message of commit"
+git remote add origin https://github.com/atharvaXgarg/github-for-devops.git
+git push origin master
+git remote set-url origin https://<PAT VALUE>@github.com/atharvaXgarg/github-for-devops.git
+
 
 
