@@ -1,0 +1,8 @@
+git init
+git status
+git add .   OR   git add filename
+git rm --cached filename
+git restore
+git commit -m "message of commit"
+
+
